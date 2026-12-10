@@ -136,21 +136,7 @@ body::before { display: none; }
 .adventure-note p { color: var(--muted); margin: 0; }
 .adventure-note strong { color: var(--text); }
 .media-placeholder { display: grid; place-items: center; min-height: 115px; padding: 18px; margin-top: 20px; border: 1px dashed var(--line-strong); border-radius: 10px; background: #f8f9fb; color: var(--subtle); text-align: center; font-size: .78rem; }
-.football-photo-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 22px; }
-.football-photo-gallery img { display: block; width: 100%; aspect-ratio: 4 / 5; border: 1px solid var(--line); border-radius: 10px; background: var(--bg-soft); object-fit: contain; object-position: center; }
-.taekwondo-photo-slider { margin-top: 22px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--bg-soft); }
-.taekwondo-photo-slides { min-height: 280px; }
-.taekwondo-photo-slide { display: grid; min-height: 280px; grid-template-rows: minmax(0,1fr) auto; justify-items: center; margin: 0; }
-.taekwondo-photo-slide[hidden] { display: none; }
-.taekwondo-photo-slide img { display: block; width: 100%; height: 280px; object-fit: contain; object-position: center; }
-.taekwondo-photo-slide figcaption { padding: 8px 12px 12px; color: var(--muted); font-size: .78rem; text-align: center; }
-.taekwondo-photo-controls { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 8px 12px; border-top: 1px solid var(--line); background: #fff; color: var(--muted); font-size: .75rem; }
-.photo-slide-control { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--line-strong); border-radius: 50%; background: #fff; color: var(--accent-strong); font-size: 1.15rem; line-height: 1; cursor: pointer; }
-.photo-slide-control:disabled { opacity: .4; cursor: not-allowed; }
-.photo-slide-control:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.research-grid, .experience-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px;   .taekwondo-photo-slide, .taekwondo-photo-slides { min-height: 220px; }
-  .taekwondo-photo-slide img { height: 220px; }
-}
+.research-grid, .experience-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
 .research-card, .experience-card { padding: 28px; border-radius: var(--radius); }
 .research-card h3, .experience-card h3 { margin: 18px 0 10px; font-size: 1.4rem; font-weight: 500; }
 .research-card p, .experience-card p { color: var(--muted); margin: 0 0 18px; font-size: .88rem; }
